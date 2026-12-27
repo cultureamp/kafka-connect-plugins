@@ -63,13 +63,13 @@ dependencies {
     testRuntimeOnly("org.junit.jupiter:junit-jupiter:5.14.5")
 
     // CVE-2023-6378 https://logback.qos.ch/news.html#1.3.12
-    implementation("ch.qos.logback:logback-classic:1.6.8")
-    implementation("ch.qos.logback:logback-core:1.6.8")
+    implementation("ch.qos.logback:logback-classic:1.6.10")
+    implementation("ch.qos.logback:logback-core:1.6.10")
 
     // Previous 2.15.2 version was flagged as vulnerability:
     // CVE-2023-35116 - developers claim it's a bogus alert https://github.com/FasterXML/jackson-databind/issues/3972
     // but I guess won't hurt to upgrade it + will resolve dependency check failure
-    implementation("com.fasterxml.jackson.core:jackson-databind:2.23.0")
+    implementation("com.fasterxml.jackson.core:jackson-databind:2.23.1")
 
     // Upgraded version of Snappy Java to patch:
     // CVE-2023-34454 - https://github.com/advisories/GHSA-fjpj-2g6w-x25r
@@ -80,7 +80,7 @@ dependencies {
     // CVE-2023-42503
     implementation("org.apache.commons:commons-compress:1.28.0")
 
-    implementation("com.fasterxml.jackson.module:jackson-module-kotlin:2.23.0")
+    implementation("com.fasterxml.jackson.module:jackson-module-kotlin:2.23.1")
     implementation("org.mongodb.kafka:mongo-kafka-connect:1.16.0")
     implementation("org.mongodb:bson:5.17.0")
 
